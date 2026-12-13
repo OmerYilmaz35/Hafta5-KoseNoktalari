@@ -1,0 +1,2 @@
+Halka (K1-K4 kapali)|Nodes=8|Edges=8|Path=W6 → W5 → W4 → W3|AStarExp=4|DijkExp=6|Len=26,5
+Halka + koseler (13 dugum)|Nodes=13|Edges=23|Path=K4 → K3 → W3|AStarExp=4|DijkExp=10|Len=18,5
